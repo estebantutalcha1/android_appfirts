@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Ejemplo Tienda</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email_label">Correo electrónico</string>
+    <string name="password_label">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="new_client_registration">¿Eres un cliente nuevo? Regístrate aquí</string>
+
+    <!-- Registration Screen -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="full_name_label">Nombre completo</string>
+    <string name="register_button">Registrarse</string>
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_message">Bienvenido, elige una categoría:</string>
+    <string name="cat_aseo">Departamento de Aseo</string>
+    <string name="cat_papas">Papas</string>
+    <string name="cat_gaseosas">Gaseosas</string>
+    <string name="cat_zenu">Zenu</string>
+
+    <!-- Category Screens -->
+    <string name="available_products">Productos Disponibles</string>
+    <string name="back_button">Volver</string>
+    <string name="header_product">Producto</string>
+    <string name="header_price">Precio</string>
+    <string name="header_stock">Stock</string>
+</resources>
